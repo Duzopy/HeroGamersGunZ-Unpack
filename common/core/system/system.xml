@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<XML>
+	<XMLHEADER>version="1.0" encoding="UTF-8"</XMLHEADER>
+
+	<SKIN>Default</SKIN>
+	
+	<DEFFONT>Tahoma</DEFFONT>
+	
+	<IME>true</IME>
+	
+	<BAREPORT>
+		<ADDR>www.battlearena.com</ADDR>
+		<DIR>incoming/gunz</DIR>
+	</BAREPORT>
+
+	<EMBLEM_URL>http://emblem.herogamers.net/</EMBLEM_URL>
+	<CASHSHOP_URL>http://gunz.herogamers.net</CASHSHOP_URL>
+	
+	<HOMEPAGE>
+	    <URL>http://gunz.herogamers.net</URL>
+	    <TITLE>HeroGamers GunZ</TITLE>
+	</HOMEPAGE>
+	
+	<LOCATORLIST>
+		<LOCATOR id="1" IP="198.50.201.161" />
+		<LOCATOR id="2" IP="198.50.201.161" />
+		<LOCATOR id="3" IP="198.50.201.161" />
+		<LOCATOR id="4" IP="198.50.201.161" />
+	</LOCATORLIST>
+</XML>

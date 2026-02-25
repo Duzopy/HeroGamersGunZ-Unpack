@@ -1,0 +1,431 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<XML ID="Login">
+	<Schema xmlns="MaietData" xmlns:dt="MaietDataTypes" />
+	
+	<PICTURE item="Login_Credits_HGLogo">
+		<BOUNDS>
+			<X>0</X>
+			<Y>0</Y>
+			<W>451</W>
+			<H>57</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>logo_medium.png</BITMAP>
+		<VISIBLE>false</VISIBLE>
+	</PICTURE>
+	
+	<PICTURE item="Login_Credits_GunZLogo">
+		<BOUNDS>
+			<X>0</X>
+			<Y>0</Y>
+			<W>281</W>
+			<H>109</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>gunz_logo_medium.png</BITMAP>
+		<VISIBLE>false</VISIBLE>
+	</PICTURE>
+
+	<FRAME item="LoginMain">
+		<FRAMELOOK>NullFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>0</X>
+			<Y>0</Y>
+			<W>800</W>
+			<H>600</H>
+		</BOUNDS>
+		<TITLEBAR>false</TITLEBAR>
+		<RESIZABLE>false</RESIZABLE>
+		<FOCUSABLE>false</FOCUSABLE>
+		<VISIBLE>false</VISIBLE>
+	</FRAME>
+
+	<FRAME item="Login_UserPassFrame" parent="LoginMain">
+		<FRAMELOOK>DefaultFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>0</X>
+			<Y>0</Y>
+			<W>290</W>
+			<H>211</H>
+		</BOUNDS>
+		<RESIZABLE>false</RESIZABLE>
+		<FOCUSABLE>false</FOCUSABLE>
+		<VISIBLE>true</VISIBLE>
+		<TEXT>STR:UI_LOGIN_01</TEXT>
+	</FRAME>
+	
+	<LABEL item="Login_UserIDLabel" parent="Login_UserPassFrame">
+		<TEXTCOLOR>
+			<R>200</R>
+			<G>200</G>
+			<B>200</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>22</X>
+			<Y>49</Y>
+			<W>107</W>
+			<H>26</H>
+		</BOUNDS>
+		<TEXT>STR:UI_LOGIN_02</TEXT>
+	</LABEL>
+	
+	<LABEL item="Login_PasswordLabel" parent="Login_UserPassFrame">
+		<TEXTCOLOR>
+			<R>200</R>
+			<G>200</G>
+			<B>200</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>22</X>
+			<Y>80</Y>
+			<W>107</W>
+			<H>26</H>
+		</BOUNDS>
+		<TEXT>STR:UI_LOGIN_03</TEXT>
+	</LABEL>
+	
+	<EDIT item="Login_ID" parent="Login_UserPassFrame">
+		<BOUNDS>
+			<X>130</X>
+			<Y>49</Y>
+			<W>137</W>
+			<H>26</H>
+		</BOUNDS>
+		<TEXT></TEXT>
+	</EDIT>
+	
+	<EDIT item="Login_Password" parent="Login_UserPassFrame">
+		<PASSWORD>true</PASSWORD>
+		<BOUNDS>
+			<X>130</X>
+			<Y>80</Y>
+			<W>137</W>
+			<H>26</H>
+		</BOUNDS>
+		<TEXT></TEXT>
+	</EDIT>
+	
+	<BUTTON item="Login_RememberUserID" parent="Login_UserPassFrame">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>118</X>
+			<Y>112</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+	</BUTTON>
+	
+	<LABEL item="Login_RememberUserIDLabel" parent="Login_UserPassFrame">
+		<TEXTCOLOR>
+			<R>200</R>
+			<G>200</G>
+			<B>200</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>149</X>
+			<Y>117</Y>
+			<W>119</W>
+			<H>13</H>
+		</BOUNDS>
+		<TEXT>STR:UI_LOGIN_04</TEXT>
+	</LABEL>
+	
+	<BUTTON item="Login_RememberServer" parent="Login_UserPassFrame">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>118</X>
+			<Y>128</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<CHECKED/>
+	</BUTTON>
+	
+	<LABEL item="Login_RememberServerLabel" parent="Login_UserPassFrame">
+		<TEXTCOLOR>
+			<R>200</R>
+			<G>200</G>
+			<B>200</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>149</X>
+			<Y>133</Y>
+			<W>119</W>
+			<H>13</H>
+		</BOUNDS>
+		<TEXT>STR:UI_LOGIN_05</TEXT>
+	</LABEL>
+	
+	<BUTTON item="Login_Login" parent="Login_UserPassFrame">
+		<BUTTONLOOK>DefaultButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>15</X>
+			<Y>168</Y>
+			<W>127</W>
+			<H>28</H>
+		</BOUNDS>
+		<DEFAULTKEY>ENTER</DEFAULTKEY>
+		<TEXT>STR:UI_LOGIN_06</TEXT> <!-- Login(&amp;G) -->
+		<FOCUSABLE>FALSE</FOCUSABLE>
+	</BUTTON>
+	
+	<BUTTON item="Exit" parent="Login_UserPassFrame">
+		<BUTTONLOOK>DefaultButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>148</X>
+			<Y>168</Y>
+			<W>127</W>
+			<H>28</H>
+		</BOUNDS>
+		<TEXT>Exit</TEXT>
+		<CONFIRMMESSAGE>STR:UI_LOGIN_07</CONFIRMMESSAGE>
+		<CONFIRMLOOK>DefaultFrameLook</CONFIRMLOOK>
+		<FOCUSABLE>FALSE</FOCUSABLE>
+	</BUTTON>
+	
+	<PICTURE item="Login_BottomPanel" parent="LoginMain">
+		<BOUNDS>
+			<X>0</X>
+			<Y>518</Y>
+			<W>800</W>
+			<H>82</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>bottom_panel_black.png</BITMAP>
+	</PICTURE>
+	
+	<LABEL item="Login_ServerSelectedLabel" parent="Login_BottomPanel">
+		<TEXTCOLOR>
+			<R>200</R>
+			<G>200</G>
+			<B>200</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>0</X>
+			<Y>0</Y>
+			<W>800</W>
+			<H>82</H>
+		</BOUNDS>
+		<TEXT></TEXT>
+	</LABEL>
+	
+	<BUTTON item="Login_OptionButton" parent="Login_BottomPanel">
+		<BUTTONLOOK>DefaultButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>25</X>
+			<Y>27</Y>
+			<W>114</W>
+			<H>28</H>
+		</BOUNDS>
+		<TEXT>STR:UI_LOGIN_08</TEXT>
+		<FOCUSABLE>FALSE</FOCUSABLE>
+	</BUTTON>
+	
+	<BUTTON item="Login_ShowServerList" parent="Login_BottomPanel">
+		<BUTTONLOOK>DefaultButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>144</X>
+			<Y>27</Y>
+			<W>114</W>
+			<H>28</H>
+		</BOUNDS>
+		<TEXT>STR:UI_LOGIN_09</TEXT>
+		<FOCUSABLE>FALSE</FOCUSABLE>
+	</BUTTON>
+	
+	<FRAME item="Login_ServerList" parent="Login">
+		<FRAMELOOK>DefaultFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>234</X>
+			<Y>152</Y>
+			<W>350</W>
+			<H>420</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>center</HALIGN>
+			<VALIGN>center</VALIGN>
+		</ALIGN>
+		<RESIZABLE>false</RESIZABLE>
+		<VISIBLE>false</VISIBLE>
+		<TEXT>STR:UI_LOGIN_10</TEXT>
+	</FRAME>
+	
+	<SERVERVIEW item="Login_ServerView" parent="Login_ServerList">
+		<BOUNDS>
+			<X>21</X>
+			<Y>43</Y>
+			<W>308</W>
+			<H>188</H>
+		</BOUNDS>
+	</SERVERVIEW>
+	
+	<BUTTON item="ServerList_Select" parent="Login_ServerList">
+		<BUTTONLOOK>DefaultButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>21</X>
+			<Y>373</Y>
+			<W>150</W>
+			<H>28</H>
+		</BOUNDS>
+		<TEXT>STR:UI_LOGIN_11</TEXT>
+		<FOCUSABLE>FALSE</FOCUSABLE>
+	</BUTTON>
+	
+	<BUTTON item="ServerList_Close" parent="Login_ServerList">
+		<BUTTONLOOK>DefaultButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>177</X>
+			<Y>373</Y>
+			<W>152</W>
+			<H>28</H>
+		</BOUNDS>
+		<TEXT>STR:UI_LOGIN_12</TEXT>
+		<FOCUSABLE>FALSE</FOCUSABLE>
+	</BUTTON>
+	
+	<PICTURE item="ServerList_Legend" parent="Login_ServerList">
+		<BOUNDS>
+			<X>22</X>
+			<Y>258</Y>
+			<W>306</W>
+			<H>83</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>serverlist_legend.png</BITMAP>
+	</PICTURE>
+	
+	<LABEL item="ServerList_CWLabel" parent="Login_ServerList">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>200</R>
+			<G>200</G>
+			<B>200</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>51</X>
+			<Y>265</Y>
+			<W>113</W>
+			<H>17</H>
+		</BOUNDS>
+		<TEXT>Clan War Server</TEXT>
+	</LABEL>
+	
+	<LABEL item="ServerList_QuestLabel" parent="Login_ServerList">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>200</R>
+			<G>200</G>
+			<B>200</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>51</X>
+			<Y>282</Y>
+			<W>113</W>
+			<H>17</H>
+		</BOUNDS>
+		<TEXT>Quest Server</TEXT>
+	</LABEL>
+	
+	<LABEL item="ServerList_EventLabel" parent="Login_ServerList">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>200</R>
+			<G>200</G>
+			<B>200</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>51</X>
+			<Y>298</Y>
+			<W>113</W>
+			<H>17</H>
+		</BOUNDS>
+		<TEXT>Event Server</TEXT>
+	</LABEL>
+	
+	<LABEL item="ServerList_SurvivalLabel" parent="Login_ServerList">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>200</R>
+			<G>200</G>
+			<B>200</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>51</X>
+			<Y>314</Y>
+			<W>113</W>
+			<H>17</H>
+		</BOUNDS>
+		<TEXT>Survival</TEXT>
+	</LABEL>
+	
+	<LABEL item="ServerList_DTLabel" parent="Login_ServerList">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>200</R>
+			<G>200</G>
+			<B>200</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>185</X>
+			<Y>265</Y>
+			<W>113</W>
+			<H>17</H>
+		</BOUNDS>
+		<TEXT>Duel Tournament</TEXT>
+	</LABEL>
+	
+	<FRAME item="Login_ConnectingWait">
+		<FRAMELOOK>NullFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>0</X>
+			<Y>0</Y>
+			<W>800</W>
+			<H>600</H>
+		</BOUNDS>
+		<TITLEBAR>false</TITLEBAR>
+		<RESIZABLE>false</RESIZABLE>
+		<FOCUSABLE>false</FOCUSABLE>
+		<VISIBLE>false</VISIBLE>
+	</FRAME>
+	
+	<ANIMATION item="Login_ConnectingAni" parent="Login_ConnectingWait">
+		<PLAYMODE>repetition</PLAYMODE>
+		<ANIMTEMPLATE>ConnectingAnimation</ANIMTEMPLATE>
+		<BOUNDS>
+			<X>373</X>
+			<Y>272</Y>
+			<W>54</W>
+			<H>55</H>
+		</BOUNDS>
+	</ANIMATION>
+	
+	<LABEL item="Login_ConnectingPhase" parent="Login_ConnectingWait">
+		<TEXTCOLOR>
+			<R>200</R>
+			<G>200</G>
+			<B>200</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>0</X>
+			<Y>0</Y>
+			<W>640</W>
+			<H>20</H>
+		</BOUNDS>
+		<TEXT></TEXT>
+	</LABEL>
+	
+	<PICTURE item="Login_FadeInDummy">
+		<BOUNDS>
+			<X>0</X>
+			<Y>0</Y>
+			<W>800</W>
+			<H>600</H>
+		</BOUNDS>
+		<STRETCH/>
+		<VISIBLE>false</VISIBLE>
+		<BITMAP>blacknullframe.tga</BITMAP>
+	</PICTURE>
+	
+</XML>

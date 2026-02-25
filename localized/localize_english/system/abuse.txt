@@ -1,0 +1,6 @@
+1,puto
+1,puta
+1,herogamers.ga
+1,mercader
+1,mercaderes
+END

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<XML>
+
+	<!--
+		MatchServer filter word list.
+	-->
+	
+	<CHARACTER_TABLE>
+		<CHARACTER Value="a">
+			<MAP_CHARACTER>@</MAP_CHARACTER>
+			<MAP_CHARACTER>à</MAP_CHARACTER>
+			<MAP_CHARACTER>á</MAP_CHARACTER>
+		</CHARACTER>
+	</CHARACTER_TABLE>
+	
+	<WORD Value="eurogunz">
+		<FLAGS>
+			<NUMBERS_AS_WILDCARDS/>
+		</FLAGS>
+	</WORD>
+	
+	<WORD Value="euro gunz">
+		<FLAGS>
+			<NUMBERS_AS_WILDCARDS/>
+		</FLAGS>
+	</WORD>
+	
+	<WORD Value="herogamers.ga">
+		<FLAGS>
+			<NUMBERS_AS_WILDCARDS/>
+		</FLAGS>
+	</WORD>
+	
+	<WORD Value="mercader">
+		<FLAGS>
+			<NUMBERS_AS_WILDCARDS/>
+		</FLAGS>
+	</WORD>
+</XML>

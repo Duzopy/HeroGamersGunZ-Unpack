@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<XML>
+	<!-- Loading Backgrounds -->
+	<BITMAP Type="0">
+		<ADDFILE Name="interface/default/loading/loadingbg01.jpg" />
+		<ADDFILE Name="interface/default/loading/loadingbg02.jpg" />
+		<ADDFILE Name="interface/default/loading/loadingbg03.jpg" />
+		<ADDFILE Name="interface/default/loading/loadingbg04.jpg" />
+	</BITMAP>
+	
+	<!-- Bottom Loading Black Panel -->
+	<BITMAP Type="1">
+		<ADDFILE Name="interface/default/bottom_panel_black.png" />
+	</BITMAP>
+	
+	<!-- Loading Bar Image -->
+	<BITMAP Type="2">
+		<ADDFILE Name="interface/default/loading/loadingbar.png" />
+	</BITMAP>
+	
+	<!-- Loading Bar Animation Frames -->
+	<BITMAP Type="3">
+		<ADDFILE Name="interface/default/loading/loadbar01.png" />
+		<ADDFILE Name="interface/default/loading/loadbar02.png" />
+		<ADDFILE Name="interface/default/loading/loadbar03.png" />
+		<ADDFILE Name="interface/default/loading/loadbar04.png" />
+		<ADDFILE Name="interface/default/loading/loadbar05.png" />
+		<ADDFILE Name="interface/default/loading/loadbar06.png" />
+		<ADDFILE Name="interface/default/loading/loadbar07.png" />
+		<ADDFILE Name="interface/default/loading/loadbar08.png" />
+		<ADDFILE Name="interface/default/loading/loadbar09.png" />
+		<ADDFILE Name="interface/default/loading/loadbar10.png" />
+	</BITMAP>
+	
+	<!-- HeroGamers Small Logo -->
+	<BITMAP Type="4">
+		<ADDFILE Name="interface/default/logo_small.png" />
+	</BITMAP>
+</XML>
